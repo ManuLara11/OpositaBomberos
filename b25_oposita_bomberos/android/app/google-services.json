@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533498514330",
+    "project_id": "b25-opositabomberos",
+    "storage_bucket": "b25-opositabomberos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533498514330:android:1a2e41d6c165533d83c823",
+        "android_client_info": {
+          "package_name": "com.example.b25_oposita_bomberos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7J71Pj5lKXfocHgEXMZt8J-IptE8-7jQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
